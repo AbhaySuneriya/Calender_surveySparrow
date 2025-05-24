@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1",
+    "title": "Team Meeting",
+    "date": "2025-05-25",
+    "startTime": "09:00",
+    "endTime": "10:30",
+    "duration": 90,
+    "color": "blue",
+    "description": "Weekly team sync meeting"
+  },
+  {
+    "id": "2",
+    "title": "Project Review",
+    "date": "2025-05-25",
+    "startTime": "9:00",
+    "endTime": "10:00",
+    "duration": 60,
+    "color": "red",
+    "description": "Quarterly project review"
+  },
+  {
+    "id": "3",
+    "title": "Lunch Break",
+    "date": "2025-05-25",
+    "startTime": "12:00",
+    "endTime": "13:00",
+    "duration": 60,
+    "color": "green",
+    "description": "Lunch with colleagues"
+  },
+  {
+    "id": "4",
+    "title": "Client Call",
+    "date": "2025-05-26",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "duration": 90,
+    "color": "purple",
+    "description": "Important client presentation"
+  },
+  {
+    "id": "5",
+    "title": "Code Review",
+    "date": "2025-05-27",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "duration": 60,
+    "color": "orange",
+    "description": "Review pull requests"
+  },
+  {
+    "id": "6",
+    "title": "Workshop",
+    "date": "2025-05-28",
+    "startTime": "09:30",
+    "endTime": "11:30",
+    "duration": 120,
+    "color": "teal",
+    "description": "React development workshop"
+  },
+  {
+    "id": "7",
+    "title": "Standup",
+    "date": "2025-05-29",
+    "startTime": "09:15",
+    "endTime": "09:45",
+    "duration": 30,
+    "color": "indigo",
+    "description": "Daily standup meeting"
+  },
+  {
+    "id": "8",
+    "title": "Design Review",
+    "date": "2025-05-29",
+    "startTime": "09:30",
+    "endTime": "10:30",
+    "duration": 60,
+    "color": "pink",
+    "description": "UI/UX design review session"
+  },
+   {
+    "id": "9",
+    "title": "Project Review",
+    "date": "2025-06-25",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "duration": 60,
+    "color": "red",
+    "description": "Quarterly project review"
+  },
+  {
+    "id": "10",
+    "title": "Project submit",
+    "date": "2025-06-02",
+    "startTime": "11:00",
+    "endTime": "01:00",
+    "duration": 60,
+    "color": "red",
+    "description": "Quarterly project review"
+  }
+]
